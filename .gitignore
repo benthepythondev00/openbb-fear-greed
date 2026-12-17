@@ -1,0 +1,6 @@
+__pycache__/
+*.json
+!widgets.json
+!example.json
+*.csv
+.env*

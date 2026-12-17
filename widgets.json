@@ -1,0 +1,12 @@
+{
+  "alternative_me_sentiment": {
+    "name": "Crypto Fear & Greed · Historical changes",
+    "description": "Compare the last date in an Apify export with exact UTC dates 1, 7 and 30 days earlier. Missing dates are marked explicitly.",
+    "category": "Crypto",
+    "type": "markdown",
+    "endpoint": "sentiment",
+    "source": "Alternative.me via Apify",
+    "gridData": {"w": 12, "h": 6},
+    "params": []
+  }
+}
